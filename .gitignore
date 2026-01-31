@@ -1,0 +1,15 @@
+# Ignore editor and system files
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# SWI-Prolog compiled files (common patterns)
+*.qlf
+*.wam
+
+# Logs
+*.log
